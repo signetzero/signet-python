@@ -32,7 +32,7 @@ try:
 except ImportError:  # the built-in check below is used instead
     _Ed25519PublicKey = None
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 __all__ = ["LicenseClient", "LicenseError", "Instance", "LicenseStatus", "TokenResult", "FileStorage",
            "MemoryStorage", "verify_token", "compare_versions"]
 

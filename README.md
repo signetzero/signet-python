@@ -1,6 +1,6 @@
 # Signet Python SDK
 
-Licensing for Python apps: CLI and AI tools, desktop apps (PyInstaller, Briefcase,
+[Signet](https://signetzero.com/) licensing for Python apps: CLI and AI tools, desktop apps (PyInstaller, Briefcase,
 Nuitka), and servers. Activate a key, check it offline whenever you like, re-check it
 in the background, free the seat, and find updates. One file, standard library only.
 
