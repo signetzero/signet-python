@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signet-license"
+version = "1.0.0"
+description = "Licensing for Python apps: activate, check offline, re-check, free a seat, find updates."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["cryptography>=42"]  # verifies tokens natively; without it, the built-in Ed25519 check is used
+
+[tool.setuptools]
+py-modules = ["signet_license"]
