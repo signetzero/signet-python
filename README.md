@@ -5,7 +5,8 @@ Nuitka), and servers. Activate a key, check it offline whenever you like, re-che
 in the background, free the seat, and find updates. One file, standard library only.
 
 Setup, from the console to the first check, is in the [Python SDK guide](https://signetzero.com/docs/sdks/python-sdk/) on
-[signetzero.com](https://signetzero.com/).
+[signetzero.com](https://signetzero.com/). To build a licensed command-line tool step by step, read
+[How to Add License Keys to a Python CLI Tool](https://signetzero.com/python-cli-license-keys/).
 
 It implements the [client spec](https://signetzero.com/docs/sdks/client-spec/) (`<server>/kit/spec.md`) exactly, and its tests run every
 case in the kit's test vectors. Tokens are verified with the `cryptography` package when
@@ -14,12 +15,14 @@ it is installed, and with a built-in Ed25519 check written to RFC 8032 otherwise
 
 ## Install
 
-Copy `signet_license.py` into your app, or install it from GitHub (add `[fast]` after
-`signet-license` to pull in `cryptography`):
+Install it from PyPI:
 
 ```
-pip install "signet-license @ git+https://github.com/signetzero/signet-python@v1.0.0"
+pip install signet-license
 ```
+
+Add `[fast]` to pull in `cryptography` for faster checks: `pip install "signet-license[fast]"`.
+You can also copy `signet_license.py` into your app.
 
 ## Quick start (a CLI or desktop app)
 
@@ -146,5 +149,9 @@ python -m pytest tests          # or without pytest: python tests/test_python_sd
 The tests run the kit's vectors through both signature checks, compare the built-in one
 with `cryptography` and RFC 8032's own vectors, then drive the client against a scripted
 server. Tested on Python 3.13 and 3.15, and end to end against a running server: the
-sandbox test keys, then a live license through update, download and revocation. The
-package name follows the product name once it is chosen.
+sandbox test keys, then a live license through update, download and revocation.
+
+## Other languages
+
+Signet has SDKs for ten languages, all built on the same client spec: see
+[Signet SDKs](https://signetzero.com/docs/sdks/).

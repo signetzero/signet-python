@@ -1,18 +1,18 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "signet-license"
-version = "1.0.0"
+version = "1.0.1"
 description = "Licensing for Python apps: activate, check offline, re-check, free a seat, find updates."
 readme = "README.md"
 requires-python = ">=3.9"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{name = "Signet", email = "dev@signetzero.com"}]
 keywords = ["license", "licensing", "license-key", "software-licensing", "ed25519"]
 classifiers = [
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
     "Topic :: Software Development :: Libraries",
@@ -20,7 +20,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://signetzero.com/docs/sdks/python-sdk/"
+Homepage = "https://signetzero.com/"
+Documentation = "https://signetzero.com/docs/sdks/python-sdk/"
+Changelog = "https://signetzero.com/changelog/"
 Source = "https://github.com/signetzero/signet-python"
 Issues = "https://github.com/signetzero/signet-python/issues"
 
