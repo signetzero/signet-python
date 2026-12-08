@@ -9,7 +9,20 @@ description = "Licensing for Python apps: activate, check offline, re-check, fre
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
+authors = [{name = "Signet", email = "dev@signetzero.com"}]
+keywords = ["license", "licensing", "license-key", "software-licensing", "ed25519"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://signetzero.com/docs/sdks/python-sdk/"
+Source = "https://github.com/signetzero/signet-python"
+Issues = "https://github.com/signetzero/signet-python/issues"
 
 [project.optional-dependencies]
 fast = ["cryptography>=42"]  # verifies tokens natively; without it, the built-in Ed25519 check is used
